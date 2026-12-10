@@ -1,0 +1,1 @@
+import{u as e}from"./VAvatar-Dh15_7-o.js";var t=`https://cuahang.ap.vn`.replace(/\/+$/,``),n=e.create({baseURL:`${t}/api/v1/platform`,timeout:3e4});n.interceptors.request.use(e=>{let t=localStorage.getItem(`platform_token`);return t&&(e.headers[`x-platform-token`]=t),e});export{n as t};
